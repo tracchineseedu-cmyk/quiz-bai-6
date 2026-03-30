@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>汉语测验 (18题) - 第6课：学校社团</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; padding: 20px; display: flex; justify-content: center; color: #333; }
+        .quiz-container { background: white; width: 800px; padding: 40px; border-radius: 12px; box-shadow: 0 8px 16px rgba(0,0,0,0.1); }
+        h1 { color: #0056b3; text-align: center; border-bottom: 3px solid #28a745; padding-bottom: 15px; margin-bottom: 30px; }
+        h2 { color: #d9534f; border-left: 5px solid #0056b3; padding-left: 10px; margin-top: 40px; background: #f8f9fa; padding: 10px; border-radius: 0 8px 8px 0; }
+        .question { font-size: 18px; margin-top: 25px; font-weight: bold; }
+        .options { margin-top: 10px; padding-left: 10px; }
+        .options label { display: block; background: #e9ecef; margin: 8px 0; padding: 12px; border-radius: 6px; cursor: pointer; transition: background-color 0.3s; }
+        .options label:hover { background: #d0e1f9; }
+        .options input { margin-right: 15px; transform: scale(1.2); }
+        button { width: 100%; padding: 15px; background: #0056b3; color: white; border: none; font-size: 20px; border-radius: 8px; cursor: pointer; margin-top: 40px; font-weight: bold; transition: background-color 0.3s; }
+        button:hover { background: #004494; }
+        #result { margin-top: 25px; font-size: 22px; font-weight: bold; text-align: center; padding: 15px; border-radius: 8px; display: none; }
+        .correct-ans { background-color: #d4edda !important; border: 1px solid #c3e6cb; }
+        .wrong-ans { background-color: #f8d7da !important; border: 1px solid #f5c6cb; }
+    </style>
+</head>
+<body>
+
+<div class="quiz-container">
+    <h1>第6课：学校社团<br>综合测验 (Bài kiểm tra tổng hợp - 18 câu)</h1>
+    <form id="quizForm">
+        
+        <!-- PHẦN 1: TỪ VỰNG -->
+        <h2>第一部分：词语练习 (Từ vựng)</h2>
+        
+        <div class="question">1. 我们俩根本就没有共同点，______我同意的，他都反对。</div>
+        <div class="options" id="opt-q1">
+            <label><input type="radio" name="q1" value="A"> A. 凡是</label>
+            <label><input type="radio" name="q1" value="B"> B. 一旦</label>
+            <label><input type="radio" name="q1" value="C"> C. 热门</label>
+        </div>
+
+        <div class="question">2. 所有的会员都同意，只有他是个______，无论如何不同意。</div>
+        <div class="options" id="opt-q2">
+            <label><input type="radio" name="q2" value="A"> A. 例外</label>
+            <label><input type="radio" name="q2" value="B"> B. 协会</label>
+            <label><input type="radio" name="q2" value="C"> C. 画家</label>
+        </div>
+
+        <div class="question">3. 这种产品在市场上很______，刚运来就卖光了。</div>
+        <div class="options" id="opt-q3">
+            <label><input type="radio" name="q3" value="A"> A. 火</label>
+            <label><input type="radio" name="q3" value="B"> B. 抢手</label>
+            <label><input type="radio" name="q3" value="C"> C. 热门</label>
+        </div>
+
+        <div class="question">4. 你现在还不是会员，你得先向有关部门______，才能成为会员。</div>
+        <div class="options" id="opt-q4">
+            <label><input type="radio" name="q4" value="A"> A. 欣赏</label>
+            <label><input type="radio" name="q4" value="B"> B. 签名</label>
+            <label><input type="radio" name="q4" value="C"> C. 申请</label>
+        </div>
+
+        <div class="question">5. 老王说了，这件事______在他身上，他会解决，让我们别担心了。</div>
+        <div class="options" id="opt-q5">
+            <label><input type="radio" name="q5" value="A"> A. 签</label>
+            <label><input type="radio" name="q5" value="B"> B. 包</label>
+            <label><input type="radio" name="q5" value="C"> C. 加入</label>
+        </div>
+
+        <div class="question">6. 别看他看起来很有道理，其实他只会空谈，根本没有______经验。</div>
+        <div class="options" id="opt-q6">
+            <label><input type="radio" name="q6" value="A"> A. 实践</label>
+            <label><input type="radio" name="q6" value="B"> B. 入门</label>
+            <label><input type="radio" name="q6" value="C"> C. 社团</label>
+        </div>
+
+        <!-- PHẦN 2: NGỮ PHÁP -->
+        <h2>第二部分：语法练习 (Ngữ pháp)</h2>
+
+        <div class="question">7. ______参加社团，包你认识很多人。</div>
+        <div class="options" id="opt-q7">
+            <label><input type="radio" name="q7" value="A"> A. 凡是</label>
+            <label><input type="radio" name="q7" value="B"> B. 一旦</label>
+            <label><input type="radio" name="q7" value="C"> C. 既然</label>
+        </div>
+
+        <div class="question">8. 学生组织，____________，就是大家一起学习，一起做喜欢的事儿，一起玩儿。</div>
+        <div class="options" id="opt-q8">
+            <label><input type="radio" name="q8" value="A"> A. 说白了</label>
+            <label><input type="radio" name="q8" value="B"> B. 那就看</label>
+            <label><input type="radio" name="q8" value="C"> C. 哪怕</label>
+        </div>
+
+        <div class="question">9. ______是本校学生都能参加，留学生也不例外。</div>
+        <div class="options" id="opt-q9">
+            <label><input type="radio" name="q9" value="A"> A. 一旦</label>
+            <label><input type="radio" name="q9" value="B"> B. 无论</label>
+            <label><input type="radio" name="q9" value="C"> C. 凡是</label>
+        </div>
+
+        <div class="question">10. 老师和学习内容都是一样的，能不能取得好成绩，____________你自己的能力和努力程度了。</div>
+        <div class="options" id="opt-q10">
+            <label><input type="radio" name="q10" value="A"> A. 那就看</label>
+            <label><input type="radio" name="q10" value="B"> B. 说白了</label>
+            <label><input type="radio" name="q10" value="C"> C. 凡是</label>
+        </div>
+
+        <div class="question">11. 这部电影说白了就是一个老套的爱情故事，____________。</div>
+        <div class="options" id="opt-q11">
+            <label><input type="radio" name="q11" value="A"> A. 大家都喜欢看</label>
+            <label><input type="radio" name="q11" value="B"> B. 所以非常好看</label>
+            <label><input type="radio" name="q11" value="C"> C. 没什么特别的地方</label>
+        </div>
+
+        <div class="question">12. ____________，就是也欣赏中国画，也学着画一点儿。</div>
+        <div class="options" id="opt-q12">
+            <label><input type="radio" name="q12" value="A"> A. 凡是</label>
+            <label><input type="radio" name="q12" value="B"> B. 简单地说</label>
+            <label><input type="radio" name="q12" value="C"> C. 那就看</label>
+        </div>
+
+        <!-- PHẦN 3: MẪU CÂU GIAO TIẾP -->
+        <h2>第三部分：实用招牌句 (Mẫu câu thực dụng)</h2>
+
+        <div class="question">13. 大卫想认识一些中国朋友，他问王丽：“__________________？”</div>
+        <div class="options" id="opt-q13">
+            <label><input type="radio" name="q13" value="A"> A. 谁能帮我认识朋友</label>
+            <label><input type="radio" name="q13" value="B"> B. 有没有什么活动我可以参加</label>
+            <label><input type="radio" name="q13" value="C"> C. 我们可以一起玩吗</label>
+        </div>
+
+        <div class="question">14. 大卫不知道参加什么社团好，王丽说：“__________________。”</div>
+        <div class="options" id="opt-q14">
+            <label><input type="radio" name="q14" value="A"> A. 那就看你自己的兴趣和目的了</label>
+            <label><input type="radio" name="q14" value="B"> B. 电影协会比较有意思</label>
+            <label><input type="radio" name="q14" value="C"> C. 随便参加一个吧</label>
+        </div>
+
+        <div class="question">15. 大卫担心自己没学过中国画，人家不要他。王丽安慰他说：“像你这样的，_________。”</div>
+        <div class="options" id="opt-q15">
+            <label><input type="radio" name="q15" value="A"> A. 没人要</label>
+            <label><input type="radio" name="q15" value="B"> B. 肯定要</label>
+            <label><input type="radio" name="q15" value="C"> C. 准抢手</label>
+        </div>
+
+        <div class="question">16. 大卫决定加入中国画协会，他问同学：“请问，加入这个社团_________？”</div>
+        <div class="options" id="opt-q16">
+            <label><input type="radio" name="q16" value="A"> A. 需要什么手续</label>
+            <label><input type="radio" name="q16" value="B"> B. 需要交多少钱</label>
+            <label><input type="radio" name="q16" value="C"> C. 在哪儿填表</label>
+        </div>
+
+        <div class="question">17. 同学回答大卫：“很简单，这是入会_________，请你填一下。”</div>
+        <div class="options" id="opt-q17">
+            <label><input type="radio" name="q17" value="A"> A. 证明</label>
+            <label><input type="radio" name="q17" value="B"> B. 申请表</label>
+            <label><input type="radio" name="q17" value="C"> C. 费用</label>
+        </div>
+
+        <div class="question">18. 填完表后，同学说：“等一下，你得在这儿_________，再写上日期。”</div>
+        <div class="options" id="opt-q18">
+            <label><input type="radio" name="q18" value="A"> A. 交钱</label>
+            <label><input type="radio" name="q18" value="B"> B. 画画</label>
+            <label><input type="radio" name="q18" value="C"> C. 签名</label>
+        </div>
+
+        <button type="button" onclick="checkAnswers()">提交试卷 (Nộp bài)</button>
+        <div id="result"></div>
+    </form>
+</div>
+
+<script>
+    function checkAnswers() {
+        // Đáp án chuẩn cho 18 câu
+        const answers = {
+            q1: "A", q2: "A", q3: "B", q4: "C", q5: "B", q6: "A",
+            q7: "B", q8: "A", q9: "C", q10: "A", q11: "C", q12: "B",
+            q13: "B", q14: "A", q15: "C", q16: "A", q17: "B", q18: "C"
+        };
+        
+        let score = 0;
+        const total = Object.keys(answers).length;
+        let form = document.forms["quizForm"];
+        
+        // Reset styles
+        const allLabels = document.querySelectorAll('.options label');
+        allLabels.forEach(label => {
+            label.classList.remove('correct-ans', 'wrong-ans');
+        });
+
+        // Kiểm tra từng câu
+        let allAnswered = true;
+        for (let q in answers) {
+            let selected = form[q].value;
+            if (!selected) {
+                allAnswered = false;
+            }
+            
+            let optionsDiv = document.getElementById('opt-' + q);
+            let labels = optionsDiv.getElementsByTagName('label');
+            
+            for (let label of labels) {
+                let input = label.querySelector('input');
+                // Nếu đây là đáp án đúng, bôi xanh lá
+                if (input.value === answers[q]) {
+                    label.classList.add('correct-ans');
+                }
+                // Nếu chọn sai, bôi đỏ lựa chọn đó
+                if (input.checked && input.value !== answers[q]) {
+                    label.classList.add('wrong-ans');
+                }
+            }
+
+            if (selected === answers[q]) {
+                score++;
+            }
+        }
+        
+        // Cảnh báo nếu chưa làm hết
+        if (!allAnswered) {
+            alert("Bạn chưa chọn đáp án cho tất cả các câu hỏi. Tuy nhiên hệ thống vẫn sẽ chấm điểm các câu bạn đã làm.");
+        }
+        
+        // Tính toán hiển thị kết quả
+        let resultDiv = document.getElementById("result");
+        resultDiv.style.display = "block";
+        
+        let finalScore = Math.round((score / total) * 100);
+        
+        if (finalScore === 100) {
+            resultDiv.style.backgroundColor = "#d4edda";
+            resultDiv.style.color = "#155724";
+            resultDiv.innerHTML = "🎉 太棒了！(Tuyệt đỉnh!) Bạn trả lời đúng " + score + "/" + total + " câu. Đạt " + finalScore + " điểm!";
+        } else if (finalScore >= 60) {
+            resultDiv.style.backgroundColor = "#fff3cd";
+            resultDiv.style.color = "#856404";
+            resultDiv.innerHTML = "👍 不错！(Tốt lắm!) Bạn trả lời đúng " + score + "/" + total + " câu. Đạt " + finalScore + " điểm. Hãy xem lại các câu bôi đỏ nhé!";
+        } else {
+            resultDiv.style.backgroundColor = "#f8d7da";
+            resultDiv.style.color = "#721c24";
+            resultDiv.innerHTML = "💪 继续努力！(Cố gắng lên nhé!) Bạn trả lời đúng " + score + "/" + total + " câu. Đạt " + finalScore + " điểm. Ôn lại bài khóa rồi làm lại nào!";
+        }
+    }
+</script>
+
+</body>
+</html>
